@@ -271,6 +271,56 @@ h2 {
     font-size: 18px;
 }
 
+/* NEWS */
+
+.news-item {
+    max-width: 760px;
+}
+
+.news-item time {
+    display: block;
+
+    color: var(--muted);
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.news-item h3 {
+    margin: 12px 0 16px;
+
+    font-size: clamp(19px, 1.5vw, 24px);
+    line-height: 1.3;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+}
+
+.news-item p {
+    margin: 0 0 12px;
+}
+
+.news-item ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.news-item li {
+    color: var(--muted);
+
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.news-item a {
+    color: var(--accent);
+}
+
+.news-item a:hover {
+    text-decoration: underline;
+}
+
 /* FOOTER */
 
 footer {
