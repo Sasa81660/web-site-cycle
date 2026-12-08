@@ -215,8 +215,13 @@ h2 {
 }
 
 .facts a,
-.contacts a {
+.contacts a,
+.row p a {
     color: var(--accent);
+}
+
+.row p a:hover {
+    text-decoration: underline;
 }
 
 /* SECTIONS */
